@@ -52,6 +52,8 @@ We want to create a programming language that is designed to create maintainable
 | CI | Continuous Integration | Travis-CI |
 | IDE | Integrated Development Environment | Eclipse |
 | Transpiler | A translator that converts from language A to language B | Kotlin JS |
+| N/A | Not applicable. | It will be used when we have no idea what to write. |
+| TBD | To be determined. | N/A |
 
 ### 1.3 Intended Audience and Reading Suggestions
 
