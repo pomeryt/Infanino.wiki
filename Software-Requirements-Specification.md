@@ -54,6 +54,9 @@ We want to create a programming language that is designed to create maintainable
 | Transpiler | A translator that converts from language A to language B | Kotlin JS |
 | N/A | Not applicable. | It will be used when we have no idea what to write. |
 | TBD | To be determined. | N/A |
+| Black Cat, White Cat | A cat is good as long as it catches mice. The color of cat doesn't matter.| TBD. |
+| Behavioral Polymorphism | The ability of an object to take on many forms based on its behaviors. | TBD. |
+| Syntax Sugar | Having multiple ways to write code for same thing. | In Java, x = x + 3; and x += 3; are same ways to increment the variable x by 3. |
 
 ### 1.3 Intended Audience and Reading Suggestions
 
@@ -72,12 +75,23 @@ TBD.
 
 ### 2.1 Product Perspective
 
-Describe the context and origin of the product being specified in this SRS. For example, state
-whether this product is a follow-on member of a product family, a replacement for certain existing
-systems, or a new, self-contained product. If the SRS defines a component of a larger system,
-relate the requirements of the larger system to the functionality of this software and identify
-interfaces between the two. A simple diagram that shows the major components of the overall
-system, subsystem interconnections, and external interfaces can be helpful.
+We have following philosophies in the development of Infanino:
+
+1. Black Cat, White Cat (黑猫白猫)
+
+    It's the phrase used by [Deng Xiaoping](https://en.wikipedia.org/wiki/Deng_Xiaoping) to express his [pragmatism](https://en.wikipedia.org/wiki/Pragmatism). The actual quote is "不管白猫黑猫，能捉到老鼠就是好猫", which can be translated to "It doesn't matter if a cat is black or white, so long as it catches mice." This idea inspires us to create a concept of Behavioral Polymorphism.
+
+1. Human Language
+
+    We want to create a programming language that is close to human language as much as possible. In other words, we would avoid using special characters such as curly braces and semicolons.
+
+1. Immunity
+
+    We want to create a programming language that has an immune system. It should be able to catch anti-patterns and make sure it protects itself from bad codes.
+
+1. Simplicity of Syntax
+
+    It does not contain syntax sugar. It promotes the uniformity of coding style among programmers.
 
 ### 2.2 Product Functions
 
