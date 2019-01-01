@@ -57,6 +57,7 @@ We want to create a programming language that is designed to create maintainable
 | Black Cat, White Cat | A cat is good as long as it catches mice. The color of cat doesn't matter.| TBD. |
 | Behavioral Polymorphism | The ability of an object to take on many forms based on its behaviors. | TBD. |
 | Syntax Sugar | Having multiple ways to write code for same thing. | In Java, x = x + 3; and x += 3; are same ways to increment the variable x by 3. |
+| Test Harness | An automated testing system | JUnit |
 
 ### 1.3 Intended Audience and Reading Suggestions
 
@@ -95,11 +96,8 @@ We have following philosophies in the development of Infanino:
 
 ### 2.2 Product Functions
 
-Summarize the major functions the product must perform or must let the user perform. Details
-will be provided in Section 3, so only a high level summary (such as a bullet list) is needed here.
-Organize the functions to make them understandable to any reader of the SRS. A picture of the
-major groups of related requirements and how they relate, such as a top level data flow diagram or
-object class diagram, is often effective.
+The main function of Infanino is to translate its code into another language. <br>
+[See the sequence diagram about the translation process.](https://sequencediagram.org/index.html#initialData=C4S2BsFMAIBUAsYAcBOB7AxpAzt6aAzaYFAQwDttxTQ1zoD0BbaASXIIpHLWN+FIoA5pGDRq5IQFdSIgHQAoBaQzA0KaAAV0QskyaQUCpINAYQJ8mNYARAKLHTIc5bEBlAWegBBcqXAAngBehtiOKGYWFGKwOGIAEoLkOGEmEc5RVnBklEggUEYK2mi6pPqG0AC0AHxs9gBc0ADqKGAwGGgAJjDcbBxcPIrFpeUaADxjlZV1do0AYir5YDQwAO6twKCS0B3digo8wDBoAG4Vw3oGKPPcINjwO13cQkoXZVdVtbaz0B6mxDkqDQQHRFN9Pr9PM4fH5AiEUNhGgBhRAYADWxEQ0AAjjJwGAAtAUFIoNh9v4xAA1EHUWj0GyiSCqSCdBTgiZTSHAjAw-zBUKNOwodAaACyKVkkCKOkuFQ502+jRsdyQ1EJQpF0HFuElikOxzOGjeo0aAHFeAAjFQYtSYmAWyBCbjkZ6KSDkVnsybTP5eXx8+GI6DUtC0kH0AByaDEczQUg9+3BNTgcWgiRQyVwjQASvG7cQ4mTlOAxAAhdBo90p7BiJGkbA4aAMo7Mz32aDy6sJJIpQXC9RaiUiaUlWXjb0zJUqtXQDUD7XYSUHaMG84y96GM2W618fMOp3kF2SN0etntzuxGtpntZ6ALfIs3fdFtiC0VqtHK8Yes4RPt5OwICeQFI0gEUECRxgueE5gbkD7XNApruoYKyPN00C9AIwiiOIFDSLqI4jB8naKk206kIS2BSBgWC4NABg6vIQA)
 
 ### 2.3 User Classes and Characteristics
 
