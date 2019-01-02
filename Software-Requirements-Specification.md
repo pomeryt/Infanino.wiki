@@ -49,15 +49,15 @@ We want to create a programming language that is designed to create maintainable
 
 | Term | Definition | Example |
 | ------------- |:-------------:| -----:|
-| CI | Continuous Integration | Travis-CI |
-| IDE | Integrated Development Environment | Eclipse |
-| Transpiler | A translator that converts from language A to language B | Kotlin JS |
+| CI | Continuous Integration | [Travis-CI](https://travis-ci.org/) |
+| IDE | Integrated Development Environment | [Eclipse](https://www.eclipse.org/) |
+| Transpiler | A translator that converts from language A to language B | [Kotlin JS](https://kotlinlang.org/docs/reference/js-overview.html) |
 | N/A | Not applicable. | It will be used when we have no idea what to write. |
 | TBD | To be determined. | N/A |
 | Black Cat, White Cat | A cat is good as long as it catches mice. The color of cat doesn't matter.| TBD. |
 | Behavioral Polymorphism | The ability of an object to take on many forms based on its behaviors. | TBD. |
 | Syntax Sugar | Having multiple ways to write code for same thing. | In Java, x = x + 3; and x += 3; are same ways to increment the variable x by 3. |
-| Test Harness | An automated testing system | JUnit |
+| Test Harness | An automated testing system | [JUnit](https://junit.org/) |
 
 ### 1.3 Intended Audience and Reading Suggestions
 
@@ -135,38 +135,27 @@ The actual IDE may be developed in a separate repository.
 
 ### 3.1 User Interfaces
 
-Describe the logical characteristics of each interface between the software product and the
-users. This may include sample screen images, any GUI standards or product family style guides
-that are to be followed, screen layout constraints, standard buttons and functions (e.g., help) that
-will appear on every screen, keyboard shortcuts, error message display standards, and so on.
-Define the software components for which a user interface is needed. Details of the user interface
-design should be documented in a separate user interface specification.
+1. Java 8+
 
 ### 3.2 Hardware Interfaces
 
-Describe the logical and physical characteristics of each interface between the software product
-and the hardware components of the system. This may include the supported device types, the
-nature of the data and control interactions between the software and the hardware, and
-communication protocols to be used.
+1. Windows for development.
+1. macOS for development.
+1. Linux for CI.
 
 ### 3.3 Software Interfaces
 
-Describe the connections between this product and other specific software components (name
-and version), including databases, operating systems, tools, libraries, and integrated commercial
-components. Identify the data items or messages coming into the system and going out and
-describe the purpose of each. Describe the services needed and the nature of communications.
-Refer to documents that describe detailed application programming interface protocols. Identify
-data that will be shared across software components. If the data sharing mechanism must be
-implemented in a specific way (for example, use of a global data area in a multitasking operating
-system), specify this as an implementation constraint.
+1. JVM
+
+    We use Java for development.
+
+1. [Gradle](https://gradle.org/) as build tool.
+1. [See Java libraries.](https://github.com/pomeryt/Infanino/blob/master/build.gradle)
+1. Travis-CI
 
 ### 3.4 Communications Interfaces
 
-Describe the requirements associated with any communications functions required by this
-product, including e-mail, web browser, network server communications protocols, electronic
-forms, and so on. Define any pertinent message formatting. Identify any communication standards
-that will be used, such as FTP or HTTP. Specify any communication security or encryption issues,
-data transfer rates, and synchronization mechanisms.
+All messages generated during the translation should be delivered to the IDE.
 
 ## 4. System Features
 
