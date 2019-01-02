@@ -101,42 +101,35 @@ The main function of Infanino is to translate its code into another language. <b
 
 ### 2.3 User Classes and Characteristics
 
-Identify the various user classes that you anticipate will use this product. User classes may be
-differentiated based on frequency of use, subset of product functions used, technical expertise,
-security or privilege levels, educational level, or experience. Describe the pertinent characteristics
-of each user class. Certain requirements may pertain only to certain user classes. Distinguish the
-most important user classes for this product from those who are less important to satisfy.
+1. Programmer
+
+    The main user of this product. They write code in Infanino language.
 
 ### 2.4 Operating Environment
 
-Describe the environment in which the software will operate, including the hardware platform,
-operating system and versions, and any other software components or applications with which it
-must peacefully coexist.
+The product should work on the following operating systems:
+1. Windows
+1. macOS
+1. Linux
+
+The specific versions TBD.
 
 ### 2.5 Design and Implementation Constraints
 
-Describe any items or issues that will limit the options available to the developers. These might
-include: corporate or regulatory policies; hardware limitations (timing requirements, memory
-requirements); interfaces to other applications; specific technologies, tools, and databases to be
-used; parallel operations; language requirements; communications protocols; security
-considerations; design conventions or programming standards (for example, if the customer’s
-organization will be responsible for maintaining the delivered software).
+The source code of Infanino should satisfies the following conditions:
+
+1. Zero complaints from all static analyzers.
+1. All unit tests passed.
+1. 90% or higher coverage rate.
+1. Build success in CI servers.
 
 ### 2.6 User Documentation
 
-List the user documentation components (such as user manuals, on-line help, and tutorials) that
-will be delivered along with the software. Identify any known user documentation delivery formats
-or standards.
+[Infanino Github Wiki Page](https://github.com/pomeryt/Infanino/wiki)
 
 ### 2.7 Assumptions and Dependencies
 
-List any assumed factors (as opposed to known facts) that could affect the requirements stated in
-the SRS. These could include third-party or commercial components that you plan to use, issues
-around the development or operating environment, or constraints. The project could be affected if
-these assumptions are incorrect, are not shared, or change. Also identify any dependencies the
-project has on external factors, such as software components that you intend to reuse from
-another project, unless they are already documented elsewhere (for example, in the vision and
-scope document or the project plan).
+The actual IDE may be developed in a separate repository.
 
 ## 3. External Interface Requirements
 
