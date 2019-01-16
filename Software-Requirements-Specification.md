@@ -26,7 +26,7 @@
     1. [Software Interfaces](#33-software-interfaces)
     1. [Communications Interfaces](#34-communications-interfaces)
 1. [System Features](#4-system-features)
-    1. [System Feature 1](#41-system-feature-1)
+    1. [Behavioral Polymorphism](#41-behavioral-polymorphism)
     1. [System Feature 2 (and so on)](#42-system-feature-2-and-so-on)
 1. [Other Nonfunctional Requirements](#5-other-nonfunctional-requirements)
     1. [Performance Requirements](#51-performance-requirements)
@@ -159,43 +159,32 @@ All messages generated during the translation should be delivered to the IDE.
 
 ## 4. System Features
 
-This template illustrates organizing the functional requirements for the product by system
-features, the major services provided by the product. You may prefer to organize this section by
-use case, mode of operation, user class, object class, functional hierarchy, or combinations of
-these, whatever makes the most logical sense for your product.
+This section explains the key features of language.
 
-### 4.1 System Feature 1
-
-Don’t really say “System Feature 1.” State the feature name in just a few words.
+### 4.1 Behavioral Polymorphism
 
 * 4.1.1 Description and Priority
 
-    * Provide a short description of the feature and indicate whether it is of High,
-Medium, or Low priority. You could also include specific priority component ratings,
-such as benefit, penalty, cost, and risk (each rated on a relative scale from a low of 1
-to a high of 9).
+    * Due to the behavioral polymorphism, an object can be treated as another type of object if it has all the methods that another object has. This feature has highest priority.
 
 * 4.1.2 Stimulus/Response Sequences
 
-    * List the sequences of user actions and system responses that stimulate the
-behavior defined for this feature. These will correspond to the dialog elements
-associated with use cases.
+    The following sequence is an example of the behavioral polymorphism being used:
+
+    1. A programmer defines a type 'A'. It has two methods: 'one' and 'two'.
+
+    2. A programmer defines a type 'Z'. It has a method 'take' that accepts 'A' as a parameter.
+
+    3. A programmer defines a type 'C'. It has three methods: 'one', 'two', and 'three'.
+
+    4. A programmer can pass an object of 'C' into 'take' method as a parameter because 'C' contains all the methods (behaviors) of 'A'.
 
 * 4.1.3 Functional Requirements
 
-    * Itemize the detailed functional requirements associated with this feature. These are
-the software capabilities that must be present in order for the user to carry out the
-services provided by the feature, or to execute the use case. Include how the
-product should respond to anticipated error conditions or invalid inputs.
-Requirements should be concise, complete, unambiguous, verifiable, and necessary.
-Use “TBD” as a placeholder to indicate when necessary information is not yet
-available.
+    * A type 'A' is said to be 'sufficient' to another type 'B' under following condition:
+        'A' has all methods that 'B' has. A method in 'A' is regarded as the method in 'B' if the method name and number of parameters are same, and each corresponding parameter type, and return type are same or recursively sufficient.
 
-    * Each requirement should be uniquely identified with a sequence number or a
-meaningful tag of some kind.
-
-    * REQ-1:
-    * REQ-2:
+    * A programmer can pass any object into a constructor or method as a parameter if the type of object is sufficient to the parameter type declared in the constructor or method.
 
 ### 4.2 System Feature 2 (and so on)
 
