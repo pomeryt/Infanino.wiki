@@ -27,7 +27,7 @@
     1. [Communications Interfaces](#34-communications-interfaces)
 1. [System Features](#4-system-features)
     1. [Behavioral Polymorphism](#41-behavioral-polymorphism)
-    1. [System Feature 2 (and so on)](#42-system-feature-2-and-so-on)
+    1. [Language Syntax](#42-language-syntax)
 1. [Other Nonfunctional Requirements](#5-other-nonfunctional-requirements)
     1. [Performance Requirements](#51-performance-requirements)
     1. [Safety Requirements](#52-safety-requirements)
@@ -186,7 +186,27 @@ This section explains the key features of language.
 
     * A programmer can pass any object into a constructor or method as a parameter if the type of object is sufficient to the parameter type declared in the constructor or method.
 
-### 4.2 System Feature 2 (and so on)
+### 4.2 Language Syntax
+
+* 4.2.1 Description and Priority
+
+    * The syntax details are written [here](https://github.com/pomeryt/Infanino/wiki/Basic-Syntax). The priority is high.
+
+* 4.2.2 Stimulus/Response Sequences
+
+    The syntax will be validated in the following sequence:
+
+    1. A programmer starts compilation.
+    1. The code will be validated from the validation rules.
+    1. The code will be compiled if all validations has passed. Otherwise, it will fail to compile.
+
+* 4.2.3 Functional Requirements
+
+    * Syntax-checking is part of validations (along with the static analysis).
+    
+    * Spaces (code point: U+0020) are allowed for method names. Consecutive spaces are not allowed. 
+
+    * Syntax sugar is not allowed.
 
 ## 5. Other Nonfunctional Requirements
 
