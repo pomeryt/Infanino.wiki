@@ -121,6 +121,7 @@ The source code of Infanino should satisfies the following conditions:
 
 1. Zero complaints from all static analyzers.
 1. All unit tests passed.
+1. Each test case should not take longer than 100 milliseconds.
 1. 90% or higher coverage rate.
 1. Build success in CI servers.
 
