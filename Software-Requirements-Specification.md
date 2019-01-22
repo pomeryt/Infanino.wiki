@@ -28,6 +28,7 @@
 1. [System Features](#4-system-features)
     1. [Behavioral Polymorphism](#41-behavioral-polymorphism)
     1. [Language Syntax](#42-language-syntax)
+    1. [Static Analysis](#43-static-analysis)
 1. [Other Nonfunctional Requirements](#5-other-nonfunctional-requirements)
     1. [Performance Requirements](#51-performance-requirements)
     1. [Safety Requirements](#52-safety-requirements)
@@ -207,6 +208,22 @@ This section explains the key features of language.
     * Spaces (code point: U+0020) are allowed for method names. Consecutive spaces are not allowed. 
 
     * Syntax sugar is not allowed.
+
+### 4.3 Static Analysis
+
+* 4.3.1 Description and Priority
+
+    * Static analysis is a mandatory process in Infanino. It detects any anti-pattern in the code to maintain its quality. The priority is high.
+
+* 4.3.2 Stimulus/Response Sequences
+
+    The code will be inspected in the same sequence as 4.2.2.
+
+* 4.3.3 Functional Requirements
+
+    * The entire code should not be compiled if it does not pass the static analysis.
+
+    * We will provide the specification on a separate document.
 
 ## 5. Other Nonfunctional Requirements
 
