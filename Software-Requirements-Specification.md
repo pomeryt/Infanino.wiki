@@ -48,17 +48,7 @@ We want to create a programming language that is designed to create maintainable
 
 ### 1.2 Document Conventions
 
-| Term | Definition | Example |
-| ------------- |:-------------:| -----:|
-| CI | Continuous Integration | [Travis-CI](https://travis-ci.org/) |
-| IDE | Integrated Development Environment | [Eclipse](https://www.eclipse.org/) |
-| Transpiler | A translator that converts from language A to language B | [Kotlin JS](https://kotlinlang.org/docs/reference/js-overview.html) |
-| N/A | Not applicable. | It will be used when we have no idea what to write. |
-| TBD | To be determined. | N/A |
-| Black Cat, White Cat | A cat is good as long as it catches mice. The color of cat doesn't matter.| TBD. |
-| Behavioral Polymorphism | The ability of an object to take on many forms based on its behaviors. | TBD. |
-| Syntax Sugar | Having multiple ways to write code for same thing. | In Java, x = x + 3; and x += 3; are same ways to increment the variable x by 3. |
-| Test Harness | An automated testing system | [JUnit](https://junit.org/) |
+This document follows the [Github Markdown](https://guides.github.com/features/mastering-markdown/).
 
 ### 1.3 Intended Audience and Reading Suggestions
 
@@ -254,9 +244,17 @@ N/A
 
 ## Appendix A: Glossary
 
-Define all the terms necessary to properly interpret the SRS, including acronyms and
-abbreviations. You may wish to build a separate glossary that spans multiple projects or the entire
-organization, and just include terms specific to a single project in each SRS.
+| Term | Definition | Example |
+| ------------- |:-------------:| -----:|
+| CI | Continuous Integration | [Travis-CI](https://travis-ci.org/) |
+| IDE | Integrated Development Environment | [Eclipse](https://www.eclipse.org/) |
+| Transpiler | A translator that converts from language A to language B | [Kotlin JS](https://kotlinlang.org/docs/reference/js-overview.html) |
+| N/A | Not applicable. | It will be used when we have no idea what to write. |
+| TBD | To be determined. | N/A |
+| Black Cat, White Cat | A cat is good as long as it catches mice. The color of cat doesn't matter.| TBD. |
+| Behavioral Polymorphism | The ability of an object to take on many forms based on its behaviors. | TBD. |
+| Syntax Sugar | Having multiple ways to write code for same thing. | In Java, x = x + 3; and x += 3; are same ways to increment the variable x by 3. |
+| Test Harness | An automated testing system | [JUnit](https://junit.org/) |
 
 ## Appendix B: Analysis Models
 
