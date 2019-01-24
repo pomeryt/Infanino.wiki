@@ -262,5 +262,12 @@ TBD.
 
 ## Appendix C: To Be Determined List
 
-Collect a numbered list of the TBD (to be determined) references that remain in the SRS so they
-can be tracked to closure.
+* Reading suggestions.
+* References in the introduction.
+* Specific versions of operating environments.
+* Black Cat, White Cat example.
+* Behavioral Polymorphism example.
+* Analysis models.
+* Specification on Infanino IDE.
+* Functional requirements of the static analysis.
+* Coding guideline for the development of Infanino.
